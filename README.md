@@ -37,7 +37,7 @@ Variable la plus prédictive : checking_status (l'état du compte courant). Cela
 
 | Échantillon | AUC | Gini | KS |
 |---|---|---|---|
-| Train | 0,816% | O,631% | 0,503% |
+| Train | 0,816% | 0,631% | 0,503% |
 | Test | 0,795% | 0,589% | 0,497% |
 
 ![Courbe ROC](images/roc.png)
