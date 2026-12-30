@@ -1,4 +1,5 @@
 # credit-risk-scoring-python
+
 ![Python](https://img.shields.io/badge/python-3.14-blue)
 ![pandas](https://img.shields.io/badge/pandas-data_manipulation-150458)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-modeling-orange)
